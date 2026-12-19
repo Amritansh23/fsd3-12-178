@@ -2,7 +2,7 @@ import http from "http";
 
 const server = http.createServer((req, res) => {
   console.log("Server hit by client");
-  // res.write("<h1>Hello Client</h1>");
+  //   res.write("<h1>Hello Client</h1>");
   res.end("<h1>Hello Client</h1>");
 });
 

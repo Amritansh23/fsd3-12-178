@@ -1,26 +1,14 @@
 [
   {
-    "id": 2323,
-    "name": "fghj",
-    "price": 12,
+    "id": 101,
+    "name": "Mobile",
+    "price": 25000,
     "qty": 6
   },
   {
-    "id": 67,
-    "name": "fghj",
-    "price": 76,
-    "qty": 8
-  },
-  {
-    "id": null,
-    "name": "a",
-    "price": null,
-    "qty": 12
-  },
-  {
-    "id": null,
-    "name": "jj",
-    "price": null,
-    "qty": null
+    "id": 105,
+    "name": "HP-Laptop",
+    "price": 95000,
+    "qty": 1
   }
 ]

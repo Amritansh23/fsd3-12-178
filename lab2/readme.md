@@ -1,19 +1,11 @@
-# EventLoop
+# File System (FS Module)
 
-js is synchronous and single threaded bydefault
+# CRUD Project
 
-## there can be async behaviour
+assume we are making a cart related project
 
--with BrowserAPT-
-setTimeout, setInterval, setImmediate, nextTick
--with promises
--with event handlers
-
-# callback
-
-callback function=> that pass as argument or the parameter to another function 
-modern javascript is divided into two categories(cjs)
-
-fs module directly communicate to os rather than browser the common operation on the files are 
-1. file=> right File, read File, append File
-2. Folder=
+1. user can add any product (id,name,price,qty) into cart
+2. user can see all the items of cart
+3. user can remove item from cart
+4. user can also update quantity of product
+5. all the items should be stored after temination of project
